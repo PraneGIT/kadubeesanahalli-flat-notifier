@@ -36,7 +36,7 @@ interface StaticState {
   nextId: number;
 }
 
-const STORAGE_KEY = 'kadu_flats_static_state_v5';
+const STORAGE_KEY = 'kadu_flats_static_state_v6';
 
 const SEED_LISTINGS: ListingOut[] = [
   {
@@ -554,6 +554,32 @@ const SEED_LISTINGS: ListingOut[] = [
     noBrokerScore: 90,
     brokerVerdict: 'direct_owner',
     verdictReasons: ['direct owner post'],
+    alsoPostedOn: [],
+    shortlistStatus: null,
+    shortlistedBy: null,
+    notesCount: 0,
+  },
+  {
+    id: 21,
+    externalId: 'fb-1DF4AXrFZT',
+    source: 'facebook',
+    author: 'Facebook Group Share',
+    sourceUrl: 'https://www.facebook.com/share/p/1DF4AXrFZT/',
+    postedAt: '2026-07-09T12:00:00Z',
+    rawText:
+      'Flat available near Bagmane Tech Park / Doddanekkundi (10 mins to Kadubeesanahalli & Marathahalli). Shared via Facebook.',
+    title: 'Flat near Bagmane Tech Park / Doddanekkundi (Facebook)',
+    locality: 'Doddanekkundi',
+    bhk: '1BHK',
+    monthlyRentINR: null,
+    depositINR: null,
+    furnishing: 'semi_furnished',
+    bachelorFriendly: true,
+    availableFrom: 'Immediate',
+    contactHints: ['Facebook post'],
+    noBrokerScore: 85,
+    brokerVerdict: 'direct_owner',
+    verdictReasons: ['Facebook community share'],
     alsoPostedOn: [],
     shortlistStatus: null,
     shortlistedBy: null,
