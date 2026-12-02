@@ -22,7 +22,15 @@ class RedditAdapter:
     ) -> None:
         self.mode = mode or os.environ.get("REDDIT_ADAPTER_MODE", "auto")
         self.client = client
-        self.subreddits = subreddits or ["bangalore", "BangaloreRealEstate"]
+        self.subreddits = subreddits or [
+            "bangalorerentals",
+            "BangaloreFlatsRental",
+            "FlatandFlatmatesBLR",
+            "FlatmatesinBangalore",
+            "Bengaluru",
+            "bangalore",
+            "BangaloreRealEstate",
+        ]
 
     async def fetch_posts(self) -> SourceFetchResult:
         if self.mode == "replay":
