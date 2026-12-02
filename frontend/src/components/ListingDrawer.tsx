@@ -369,15 +369,8 @@ export function ListingDrawer({
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn btn-sm"
-                    title={
-                      detail.sourceUrl.includes('/search')
-                        ? 'Sample listing — opens live search on this platform'
-                        : 'Open original post'
-                    }
                   >
-                    {detail.sourceUrl.includes('/search')
-                      ? `Search on ${detail.source === 'twitter' ? 'X' : detail.source.charAt(0).toUpperCase() + detail.source.slice(1)} ↗`
-                      : 'View Original Post ↗'}
+                    View Original Post ↗
                   </a>
 
                   <button

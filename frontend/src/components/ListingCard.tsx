@@ -102,15 +102,8 @@ export function ListingCard({
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-sm"
-            title={
-              listing.sourceUrl.includes('/search')
-                ? 'Sample listing — opens live search on this platform'
-                : 'Open original post'
-            }
           >
-            {listing.sourceUrl.includes('/search')
-              ? `Search on ${listing.source === 'twitter' ? 'X' : listing.source.charAt(0).toUpperCase() + listing.source.slice(1)} ↗`
-              : 'View Original Post ↗'}
+            View Original Post ↗
           </a>
         </div>
 
