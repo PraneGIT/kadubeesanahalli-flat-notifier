@@ -10,7 +10,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="fb-kad-001",
         source="facebook",
         author="Anirudh Kulkarni",
-        sourceUrl="https://facebook.com/groups/bangaloreflats/posts/fb-kad-001",
+        sourceUrl="https://www.facebook.com/search/posts/?q=Kadubeesanahalli%202BHK%20Prestige%20Tech%20Park%20no%20broker",
         postedAt="2026-12-01T08:30:00Z",
         title=None,
         rawText=(
@@ -25,7 +25,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="rd-kad-001",
         source="reddit",
         author="u/anirudh_blr",
-        sourceUrl="https://reddit.com/r/bangalore/comments/rd-kad-001",
+        sourceUrl="https://www.reddit.com/r/bangalore/search/?q=Kadubeesanahalli+2BHK+Cessna+no+broker&restrict_sr=1&sort=new",
         postedAt="2026-12-01T10:15:00Z",
         title="2BHK available in Kadubeesanahalli - Direct Owner, Zero Brokerage",
         rawText=(
@@ -39,7 +39,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="tw-kad-002",
         source="twitter",
         author="@meera_nair_blr",
-        sourceUrl="https://x.com/meera_nair_blr/status/tw-kad-002",
+        sourceUrl="https://x.com/search?q=Kadubeesanahalli%202BHK%20New%20Horizon%20no%20broker&f=live",
         postedAt="2026-12-01T11:00:00Z",
         title=None,
         rawText=(
@@ -53,7 +53,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="rd-kad-003",
         source="reddit",
         author="u/karthik_sde",
-        sourceUrl="https://reddit.com/r/bangalore/comments/rd-kad-003",
+        sourceUrl="https://www.reddit.com/r/bangalore/search/?q=Kadubeesanahalli+2BHK+moving+out+owner&restrict_sr=1&sort=new",
         postedAt="2026-12-01T12:20:00Z",
         title="2BHK in Kadubeesanahalli - Moving out, owner is super chill",
         rawText=(
@@ -68,7 +68,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="tw-kad-003",
         source="twitter",
         author="@karthik_sde",
-        sourceUrl="https://x.com/karthik_sde/status/tw-kad-003",
+        sourceUrl="https://x.com/search?q=Kadubeesanahalli%202BHK%20moving%20out%20no%20broker&f=live",
         postedAt="2026-12-01T13:05:00Z",
         title=None,
         rawText=(
@@ -82,7 +82,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="fb-kad-004",
         source="facebook",
         author="Siddharth Verma",
-        sourceUrl="https://facebook.com/groups/bangaloreflatmates/posts/fb-kad-004",
+        sourceUrl="https://www.facebook.com/search/posts/?q=Kadubeesanahalli%202BHK%20bachelors%20owner",
         postedAt="2026-12-01T14:10:00Z",
         title=None,
         rawText=(
@@ -96,7 +96,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="fb-pan-005",
         source="facebook",
         author="Lakshmi Narayanan",
-        sourceUrl="https://facebook.com/groups/bangaloreflats/posts/fb-pan-005",
+        sourceUrl="https://www.facebook.com/search/posts/?q=Panathur%202BHK%20no%20broker",
         postedAt="2026-12-01T15:00:00Z",
         title=None,
         rawText=(
@@ -110,7 +110,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="rd-bel-006",
         source="reddit",
         author="u/priya_ecospace",
-        sourceUrl="https://reddit.com/r/bangalore/comments/rd-bel-006",
+        sourceUrl="https://www.reddit.com/r/bangalore/search/?q=Bellandur+2BHK+Ecospace+no+broker&restrict_sr=1&sort=new",
         postedAt="2026-12-01T15:45:00Z",
         title=None,
         rawText=(
@@ -124,7 +124,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="fb-mar-007",
         source="facebook",
         author="Suresh Babu",
-        sourceUrl="https://facebook.com/groups/bangaloreflats/posts/fb-mar-007",
+        sourceUrl="https://www.facebook.com/search/posts/?q=Marathahalli%202BHK%20no%20broker",
         postedAt="2026-12-01T16:15:00Z",
         title=None,
         rawText=(
@@ -138,7 +138,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="fb-brk-008",
         source="facebook",
         author="ORR Prime Realty",
-        sourceUrl="https://facebook.com/groups/bangaloreflats/posts/fb-brk-008",
+        sourceUrl="https://www.facebook.com/search/posts/?q=Kadubeesanahalli%202BHK%20rent%20flats",
         postedAt="2026-12-01T16:40:00Z",
         title=None,
         rawText=(
@@ -152,7 +152,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="tw-brk-009",
         source="twitter",
         author="@orr_deals",
-        sourceUrl="https://x.com/orr_deals/status/tw-brk-009",
+        sourceUrl="https://x.com/search?q=Kadubeesanahalli%20ORR%202BHK%20rent&f=live",
         postedAt="2026-12-01T17:00:00Z",
         title=None,
         rawText=(
@@ -165,7 +165,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="fb-disg-010",
         source="facebook",
         author="blr_homes_rohit",
-        sourceUrl="https://facebook.com/groups/bangaloreflats/posts/fb-disg-010",
+        sourceUrl="https://www.facebook.com/search/posts/?q=Kadubeesanahalli%20flat%20for%20rent%202BHK",
         postedAt="2026-12-01T17:20:00Z",
         title=None,
         rawText=(
@@ -178,7 +178,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="fb-disg-011",
         source="facebook",
         author="blr_homes_rohit",
-        sourceUrl="https://facebook.com/groups/bangaloreflats/posts/fb-disg-011",
+        sourceUrl="https://www.facebook.com/search/posts/?q=Kadubeesanahalli%20semi%20furnished%202BHK",
         postedAt="2026-12-01T17:25:00Z",
         title=None,
         rawText=(
@@ -191,7 +191,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="tw-disg-012",
         source="twitter",
         author="blr_homes_rohit",
-        sourceUrl="https://x.com/blr_homes_rohit/status/tw-disg-012",
+        sourceUrl="https://x.com/search?q=Kadubeesanahalli%202BHK%20semi%20furnished&f=live",
         postedAt="2026-12-01T17:30:00Z",
         title=None,
         rawText=(
@@ -204,7 +204,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="rd-disg-013",
         source="reddit",
         author="blr_homes_rohit",
-        sourceUrl="https://reddit.com/r/bangalore/comments/rd-disg-013",
+        sourceUrl="https://www.reddit.com/r/bangalore/search/?q=Kadubeesanahalli+2BHK+rent&restrict_sr=1&sort=new",
         postedAt="2026-12-01T17:35:00Z",
         title=None,
         rawText=(
@@ -217,7 +217,7 @@ _REPLAY_POSTS: list[RawSocialPost] = [
         externalId="rd-mun-014",
         source="reddit",
         author="u/deepak_munnekollal",
-        sourceUrl="https://reddit.com/r/bangalore/comments/rd-mun-014",
+        sourceUrl="https://www.reddit.com/r/bangalore/search/?q=Munnekollal+1BHK+no+broker&restrict_sr=1&sort=new",
         postedAt="2026-12-01T18:00:00Z",
         title=None,
         rawText=(

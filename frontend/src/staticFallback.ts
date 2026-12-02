@@ -36,7 +36,7 @@ interface StaticState {
   nextId: number;
 }
 
-const STORAGE_KEY = 'kadu_flats_static_state_v1';
+const STORAGE_KEY = 'kadu_flats_static_state_v2';
 
 const SEED_LISTINGS: ListingOut[] = [
   {
@@ -44,7 +44,7 @@ const SEED_LISTINGS: ListingOut[] = [
     externalId: 'rd-kadu-001',
     source: 'reddit',
     author: 'u/blr_owner_kadu',
-    sourceUrl: 'https://reddit.com/r/bangalore/comments/rd-kadu-001',
+    sourceUrl: 'https://www.reddit.com/r/bangalore/search/?q=Kadubeesanahalli+2BHK+no+broker&restrict_sr=1&sort=new',
     postedAt: '2026-12-01T16:30:00Z',
     rawText:
       'Direct owner 2BHK in Kadubeesanahalli near Cessna Business Park. Rent 34k, deposit 1.2L. Semi-furnished, covered parking, bachelors welcome. Zero brokerage, no broker please. Call 9845011223.',
@@ -63,7 +63,7 @@ const SEED_LISTINGS: ListingOut[] = [
     alsoPostedOn: [
       {
         source: 'twitter',
-        sourceUrl: 'https://x.com/blr_owner_kadu/status/180001',
+        sourceUrl: 'https://x.com/search?q=Kadubeesanahalli%202BHK%20no%20broker&f=live',
       },
     ],
     shortlistStatus: null,
@@ -75,7 +75,7 @@ const SEED_LISTINGS: ListingOut[] = [
     externalId: 'fb-kadu-002',
     source: 'facebook',
     author: 'Ananya Rao',
-    sourceUrl: 'https://facebook.com/groups/flatswithoutbrokersblr/posts/002',
+    sourceUrl: 'https://www.facebook.com/search/posts/?q=Kadubeesanahalli%202BHK%20no%20broker',
     postedAt: '2026-12-01T15:10:00Z',
     rawText:
       'Spacious 2BHK in Kadubesanhalli (5 min walk from Prestige Tech Park). Fully furnished with fridge, washing machine, beds. Rent 38,000 including maintenance. Direct owner posting, no brokerage.',
@@ -101,7 +101,7 @@ const SEED_LISTINGS: ListingOut[] = [
     externalId: 'tw-pan-003',
     source: 'twitter',
     author: '@siddharth_blr',
-    sourceUrl: 'https://x.com/siddharth_blr/status/180003',
+    sourceUrl: 'https://x.com/search?q=Panathur%20Kadubeesanahalli%202BHK%20rent&f=live',
     postedAt: '2026-12-01T14:20:00Z',
     rawText:
       'Moving out of our 2BHK near New Horizon / Panathur Main Road (bordering Kadubeesanahalli). Owner is chill, bachelors allowed. Rent 31k, deposit 90k. Direct handover, zero brokerage! DM or WA 9900112233.',
@@ -127,7 +127,7 @@ const SEED_LISTINGS: ListingOut[] = [
     externalId: 'rd-bel-004',
     source: 'reddit',
     author: 'u/bellandur_flatmate',
-    sourceUrl: 'https://reddit.com/r/bangalore/comments/rd-bel-004',
+    sourceUrl: 'https://www.reddit.com/r/bangalore/search/?q=Bellandur+2BHK+no+broker&restrict_sr=1&sort=new',
     postedAt: '2026-12-01T12:45:00Z',
     rawText:
       '2BHK in Bellandur Ecospace back gate, 10 mins to Kadubeesanahalli ORR. Rent 36k, semi-furnished, power backup + lift. Owner lives abroad, zero brokerage. Contact 9880114455.',
@@ -153,7 +153,7 @@ const SEED_LISTINGS: ListingOut[] = [
     externalId: 'rd-mun-014',
     source: 'reddit',
     author: 'u/deepak_munnekollal',
-    sourceUrl: 'https://reddit.com/r/bangalore/comments/rd-mun-014',
+    sourceUrl: 'https://www.reddit.com/r/bangalore/search/?q=Munnekollal+flat+rent+no+broker&restrict_sr=1&sort=new',
     postedAt: '2026-12-01T18:00:00Z',
     rawText:
       '1BHK in Munnekollal, 10 mins to Kadubeesanahalli. Rent 19k, deposit 60k. Semi-furnished, bachelors welcome. Direct owner, zero brokerage. WhatsApp 9448011223.',
@@ -179,7 +179,7 @@ const SEED_LISTINGS: ListingOut[] = [
     externalId: 'fb-mar-006',
     source: 'facebook',
     author: 'ORR Properties',
-    sourceUrl: 'https://facebook.com/groups/bangalorerentals/posts/006',
+    sourceUrl: 'https://www.facebook.com/search/posts/?q=Marathahalli%202BHK%20rent',
     postedAt: '2026-12-01T11:00:00Z',
     rawText:
       'Multiple 2BHK flats available in Marathahalli & Kadubeesanahalli. Rent 35k-42k. 1 month brokerage applicable. Call agent immediately for site visit.',
