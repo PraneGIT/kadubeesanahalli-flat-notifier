@@ -57,7 +57,11 @@ async function request<T>(url: string, init?: RequestInit): Promise<T> {
 
   if (!response.ok) {
     const contentType = response.headers.get('content-type') || '';
-    if (response.status === 404 && !contentType.includes('application/json') && url.startsWith('/api/')) {
+    if (
+      (response.status === 404 || response.status === 405) &&
+      !contentType.includes('application/json') &&
+      url.startsWith('/api/')
+    ) {
       return handleStaticFallback<T>(url, init);
     }
     let detail = `Request failed (${response.status})`;
