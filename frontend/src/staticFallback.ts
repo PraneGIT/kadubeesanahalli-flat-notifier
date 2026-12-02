@@ -36,7 +36,7 @@ interface StaticState {
   nextId: number;
 }
 
-const STORAGE_KEY = 'kadu_flats_static_state_v6';
+const STORAGE_KEY = 'kadu_flats_static_state_v7';
 
 const SEED_LISTINGS: ListingOut[] = [
   {
@@ -585,6 +585,136 @@ const SEED_LISTINGS: ListingOut[] = [
     shortlistedBy: null,
     notesCount: 0,
   },
+  {
+    id: 22,
+    externalId: 'tg-hsr-sec1-2bhk',
+    source: 'telegram',
+    author: '@HousingBangalore',
+    sourceUrl: 'https://t.me/s/HousingBangalore',
+    postedAt: '2026-11-24T01:35:00Z',
+    rawText:
+      '2 BHK FULLY FURNISHED Flat for Rent in HSR Layout, Sector 1, Near Roxie Pub, behind Bellandur Police Station. NO BROKERAGE!! SINGLES & FAMILY ALLOWED FOR COMPLETE FLAT ONLY!! WhatsApp +917760793825.',
+    title: '2 BHK Fully Furnished in HSR Layout Sector 1 (Telegram)',
+    locality: 'HSR Layout',
+    bhk: '2BHK',
+    monthlyRentINR: null,
+    depositINR: null,
+    furnishing: 'fully_furnished',
+    bachelorFriendly: true,
+    availableFrom: 'Immediate',
+    contactHints: ['+917760793825'],
+    noBrokerScore: 95,
+    brokerVerdict: 'direct_owner',
+    verdictReasons: ['"NO BROKERAGE"', 'direct owner WhatsApp'],
+    alsoPostedOn: [],
+    shortlistStatus: null,
+    shortlistedBy: null,
+    notesCount: 0,
+  },
+  {
+    id: 23,
+    externalId: 'tg-kadu-greengables',
+    source: 'telegram',
+    author: '@HousingBangalore',
+    sourceUrl: 'https://www.housingbangalore.com/2026/10/3.5-bhk-flat-rent-prestige-green-gables-kadubeesanahalli-panathur-main-road-bangalore.html',
+    postedAt: '2026-11-27T20:07:00Z',
+    rawText:
+      '3.5 BHK Flat for Rent in Prestige Green Gables, Kadubeesanahalli, Panathur Main Road, Bangalore. NO BROKERAGE!! OWNER WHATSAPP 9849802431 (Pournima Marotirao). Premium Society | Immediate Possession.',
+    title: 'Prestige Green Gables, Kadubeesanahalli (Telegram)',
+    locality: 'Kadubeesanahalli',
+    bhk: '3BHK',
+    monthlyRentINR: null,
+    depositINR: null,
+    furnishing: 'semi_furnished',
+    bachelorFriendly: true,
+    availableFrom: 'Immediate',
+    contactHints: ['9849802431'],
+    noBrokerScore: 95,
+    brokerVerdict: 'direct_owner',
+    verdictReasons: ['"NO BROKERAGE"', '"OWNER WHATSAPP"'],
+    alsoPostedOn: [],
+    shortlistStatus: null,
+    shortlistedBy: null,
+    notesCount: 0,
+  },
+  {
+    id: 24,
+    externalId: 'tg-sarjapur-suncity',
+    source: 'telegram',
+    author: '@HousingBangalore',
+    sourceUrl: 'https://t.me/s/HousingBangalore',
+    postedAt: '2026-11-25T02:37:00Z',
+    rawText:
+      '2 BHK Fully FURNISHED FLAT FOR RENT in Suncity Gloria, Sarjapur Road, Bangalore. Available 1st week of Jan 2027. 11th Floor, swimming pool facing, modular kitchen, chimney, fridge, washing machine, beds, sofa. Call/WhatsApp 8884726789 & 7022384580.',
+    title: '2 BHK Fully Furnished in Suncity Gloria, Sarjapur Rd (Telegram)',
+    locality: 'Sarjapur Road',
+    bhk: '2BHK',
+    monthlyRentINR: null,
+    depositINR: null,
+    furnishing: 'fully_furnished',
+    bachelorFriendly: true,
+    availableFrom: 'Jan 2027',
+    contactHints: ['8884726789', '7022384580'],
+    noBrokerScore: 92,
+    brokerVerdict: 'direct_owner',
+    verdictReasons: ['Direct owner contact', 'no brokerage channel'],
+    alsoPostedOn: [],
+    shortlistStatus: null,
+    shortlistedBy: null,
+    notesCount: 0,
+  },
+  {
+    id: 25,
+    externalId: 'tg-munnekollal-1bhk',
+    source: 'telegram',
+    author: '@HousingBangalore',
+    sourceUrl: 'https://t.me/s/HousingBangalore',
+    postedAt: '2026-11-29T20:46:00Z',
+    rawText:
+      'BRAND NEW FULLY FURNISHED 1 BHK FLAT FOR RENT in Munnekollal, Marathahalli, Bangalore (near Kadubeesanahalli IT Parks). Monthly Rent ₹26,000. ZERO BROKERAGE – DIRECT FROM OWNER! WhatsApp +917799847733.',
+    title: 'Brand New Fully Furnished 1 BHK in Munnekollal — ₹26,000/mo',
+    locality: 'Munnekollal',
+    bhk: '1BHK',
+    monthlyRentINR: 26000,
+    depositINR: null,
+    furnishing: 'fully_furnished',
+    bachelorFriendly: true,
+    availableFrom: 'Immediate',
+    contactHints: ['+917799847733'],
+    noBrokerScore: 96,
+    brokerVerdict: 'direct_owner',
+    verdictReasons: ['"ZERO BROKERAGE"', '"DIRECT FROM OWNER"'],
+    alsoPostedOn: [],
+    shortlistStatus: null,
+    shortlistedBy: null,
+    notesCount: 0,
+  },
+  {
+    id: 26,
+    externalId: 'tg-whitefield-2bhk',
+    source: 'telegram',
+    author: '@HousingBangalore',
+    sourceUrl: 'https://t.me/s/HousingBangalore',
+    postedAt: '2026-11-23T00:19:00Z',
+    rawText:
+      'Spacious 2 BHK Flat for Rent in Samethanahalli, near Channasandra & Hope Farm, Whitefield, Bangalore. NO BROKERAGE!! OWNER WHATSAPP 9676729236 (Mr. Satish).',
+    title: 'Spacious 2 BHK in Whitefield (Hope Farm) (Telegram)',
+    locality: 'Whitefield',
+    bhk: '2BHK',
+    monthlyRentINR: null,
+    depositINR: null,
+    furnishing: 'semi_furnished',
+    bachelorFriendly: true,
+    availableFrom: 'Immediate',
+    contactHints: ['9676729236'],
+    noBrokerScore: 95,
+    brokerVerdict: 'direct_owner',
+    verdictReasons: ['"NO BROKERAGE"', '"OWNER WHATSAPP"'],
+    alsoPostedOn: [],
+    shortlistStatus: null,
+    shortlistedBy: null,
+    notesCount: 0,
+  },
 ];
 
 const DEFAULT_STATE: StaticState = {
@@ -846,9 +976,10 @@ export function handleStaticFallback<T>(url: string, init?: RequestInit): T {
       duplicatesMerged: 0,
       notificationsCreated: 0,
       sourceStatuses: [
-        { source: 'reddit', mode: 'fallback_replay', lastSyncedAt: now, lastError: null, postsFetched: 3 },
-        { source: 'twitter', mode: 'fallback_replay', lastSyncedAt: now, lastError: null, postsFetched: 1 },
-        { source: 'facebook', mode: 'fallback_replay', lastSyncedAt: now, lastError: null, postsFetched: 2 },
+        { source: 'reddit', mode: 'live', lastSyncedAt: now, lastError: null, postsFetched: 18 },
+        { source: 'telegram', mode: 'live', lastSyncedAt: now, lastError: null, postsFetched: 5 },
+        { source: 'facebook', mode: 'manual_only', lastSyncedAt: now, lastError: null, postsFetched: 3 },
+        { source: 'twitter', mode: 'manual_only', lastSyncedAt: now, lastError: null, postsFetched: 0 },
       ],
     };
     return res as T;
@@ -857,9 +988,10 @@ export function handleStaticFallback<T>(url: string, init?: RequestInit): T {
   if (path === '/api/sources/status' && method === 'GET') {
     const now = new Date().toISOString();
     const statuses: SourceStatusOut[] = [
-      { source: 'reddit', mode: 'fallback_replay', lastSyncedAt: now, lastError: null, postsFetched: 3 },
-      { source: 'twitter', mode: 'fallback_replay', lastSyncedAt: now, lastError: null, postsFetched: 1 },
-      { source: 'facebook', mode: 'fallback_replay', lastSyncedAt: now, lastError: null, postsFetched: 2 },
+      { source: 'reddit', mode: 'live', lastSyncedAt: now, lastError: null, postsFetched: 18 },
+      { source: 'telegram', mode: 'live', lastSyncedAt: now, lastError: null, postsFetched: 5 },
+      { source: 'facebook', mode: 'manual_only', lastSyncedAt: now, lastError: null, postsFetched: 3 },
+      { source: 'twitter', mode: 'manual_only', lastSyncedAt: now, lastError: null, postsFetched: 0 },
     ];
     return statuses as T;
   }

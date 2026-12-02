@@ -36,7 +36,7 @@ const FURNISHING_OPTIONS = [
   'unfurnished',
 ] as const;
 
-const SOURCE_OPTIONS = ['facebook', 'twitter', 'reddit', 'manual'] as const;
+const SOURCE_OPTIONS = ['facebook', 'twitter', 'reddit', 'telegram', 'manual'] as const;
 
 type BrowserPerm = NotificationPermission | 'unsupported';
 

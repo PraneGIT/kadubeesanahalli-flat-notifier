@@ -75,7 +75,7 @@ def test_sync_and_listings_filters_fts_and_sorting(tmp_path: Path, monkeypatch) 
             r2 = await client.post("/api/sync")
             assert r2.status_code == 200
             d2 = r2.json()
-            assert len(d2["sourceStatuses"]) == 3
+            assert len(d2["sourceStatuses"]) == 4
 
             # 3. Re-sync is idempotent (0 new listings)
             r3 = await client.post("/api/sync")

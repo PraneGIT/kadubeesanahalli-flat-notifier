@@ -39,7 +39,7 @@ export function Header({
   unreadCount,
   onBellClick,
 }: HeaderProps) {
-  const orderedSources = ['facebook', 'twitter', 'reddit'].map((key) => {
+  const orderedSources = ['facebook', 'twitter', 'reddit', 'telegram'].map((key) => {
     const found = sourceStatuses.find((s) => s.source === key);
     return (
       found ?? {

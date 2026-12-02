@@ -1,4 +1,4 @@
-export type SourceType = 'facebook' | 'twitter' | 'reddit' | 'manual';
+export type SourceType = 'facebook' | 'twitter' | 'reddit' | 'telegram' | 'manual';
 export type BHKType = '1BHK' | '2BHK' | '3BHK' | 'Shared' | 'Unknown';
 export type FurnishingType =
   | 'fully_furnished'

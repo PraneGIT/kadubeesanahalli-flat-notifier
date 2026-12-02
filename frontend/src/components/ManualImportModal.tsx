@@ -110,6 +110,7 @@ export function ManualImportModal({
                 <option value="facebook">Facebook Group</option>
                 <option value="twitter">Twitter / X</option>
                 <option value="reddit">Reddit</option>
+                <option value="telegram">Telegram</option>
                 <option value="manual">Manual / Other</option>
               </select>
             </div>

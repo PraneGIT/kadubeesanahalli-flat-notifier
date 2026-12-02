@@ -5,13 +5,13 @@ from __future__ import annotations
 from typing import Any, Literal
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
-SourceType = Literal["facebook", "twitter", "reddit", "manual"]
+SourceType = Literal["facebook", "twitter", "reddit", "telegram", "manual"]
 BHKType = Literal["1BHK", "2BHK", "3BHK", "Shared", "Unknown"]
 FurnishingType = Literal["fully_furnished", "semi_furnished", "unfurnished", "unknown"]
 BrokerVerdict = Literal["direct_owner", "uncertain", "likely_broker"]
 ShortlistStatus = Literal["Interested", "Contacted", "Visited", "Rejected"]
 AdapterMode = Literal["live", "fallback_replay", "manual_only"]
-VALID_SYNC_SOURCES = {"reddit", "twitter", "facebook"}
+VALID_SYNC_SOURCES = {"reddit", "twitter", "facebook", "telegram"}
 
 
 def _require_non_empty_stripped(value: str) -> str:

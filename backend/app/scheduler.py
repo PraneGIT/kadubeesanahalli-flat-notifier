@@ -33,6 +33,7 @@ from app.parser import parse_post
 from app.sources.base import RawSocialPost, SourceAdapter, SourceFetchResult
 from app.sources.facebook import FacebookAdapter
 from app.sources.reddit import RedditAdapter
+from app.sources.telegram import TelegramAdapter
 from app.sources.twitter import TwitterAdapter
 
 _sync_lock = asyncio.Lock()
@@ -117,7 +118,7 @@ async def sync_sources(
         active_adapters: list[SourceAdapter] = (
             list(adapters)
             if adapters is not None
-            else [RedditAdapter(), TwitterAdapter(), FacebookAdapter()]
+            else [RedditAdapter(), TwitterAdapter(), FacebookAdapter(), TelegramAdapter()]
         )
         if sources:
             wanted = {s.strip().lower() for s in sources if s.strip()}

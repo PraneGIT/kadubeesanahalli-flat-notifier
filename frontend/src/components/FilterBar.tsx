@@ -251,6 +251,7 @@ export function FilterBar({
             <option value="facebook">Facebook</option>
             <option value="twitter">Twitter / X</option>
             <option value="reddit">Reddit</option>
+            <option value="telegram">Telegram</option>
             <option value="manual">Manual</option>
           </select>
         </div>
